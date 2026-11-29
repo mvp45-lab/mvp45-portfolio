@@ -15,7 +15,7 @@ description              : "Mechanical engineering student at Cornell. I like wo
 
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: light # light/default, dark, aqua, or desert
+color_scheme: dark # light/default, dark, aqua, or desert
 
 sass:
   style: compressed
