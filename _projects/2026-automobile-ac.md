@@ -7,28 +7,7 @@ title: "MAE 2210: Automobile Air-Conditioning System"
 
 # MAE 2210: Automobile Air-Conditioning System
 
-$$\dot{Q}_{out}$$ constant at 6.5 kW  
-$$T_{evap}$$ constant at $$5^\circ\text{C}$$
-
-Steady state  
-$$\Delta P = 0$$ in evaporator, condenser  
-$$\Delta z = \Delta V = 0$$
-
-$$
-\begin{array}{ccccc}
- & & & \dot{Q}_{out} & \\
- & \text{Compressor} & & \uparrow & \\
-\dot{W}_{in} \rightarrow & \boxed{\eta_c = 0.75} & \xrightarrow{\;2\;} & \boxed{T_3 = 50^\circ\text{C}} & \leftarrow \text{Condenser} \\
- & \uparrow {\scriptstyle 1} & & \downarrow {\scriptstyle 3} & \\
-\dot{Q}_{in} \rightarrow & \boxed{T_e = 5^\circ\text{C}} & \xleftarrow{\;4\;} & \boxed{h_4 = h_3} & \leftarrow \text{Expansion valve} \\
- & \text{Evaporator} & & &
-\end{array}
-$$
-
-1 = Saturated vapor  
-2 = Saturated liquid
-
-## A
+## Part A: Determine the R-1234yf operating pressures
 
 **R-1234yf**
 
@@ -43,7 +22,7 @@ $$
 r_p = \frac{P_2}{P_1} = 3.491
 $$
 
-## B
+## Part B: Determine the four thermodynamic states
 
 $$
 \begin{aligned}
@@ -104,7 +83,7 @@ $$
 \eta = \frac{h_{2s} - h_1}{h_2 - h_1} \quad \rightarrow \quad h_2 = h_1 + \frac{1}{\eta} \left( h_{2s} - h_1 \right) = 395.935 \ \tfrac{\text{kJ}}{\text{kg}}
 $$
 
-## C
+## Part C: Calculate R-1234yf system performance
 
 $$
 q_e = h_1 - h_4 = 96.67 \ \tfrac{\text{kJ}}{\text{kg}}
@@ -130,7 +109,7 @@ $$
 \dot{V}_1 = \dot{m} v_1 = 0.00324 \ \tfrac{\text{m}^3}{\text{s}}
 $$
 
-## D
+## Part D: Evaluate the conversion
 
 $$
 \% \, \dot{m} = \frac{0.06724 - 0.05031}{0.05031} = +33.65\%
