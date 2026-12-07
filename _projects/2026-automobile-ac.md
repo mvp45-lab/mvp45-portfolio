@@ -5,7 +5,7 @@ description: Thermodynamics class project to convert an automobile AC
 technologies:
   -Ti-84 Plus CE
 featured: false   # change to true to always show this project on your home page
-image: 
+image: /assets/images/AC picture.jpg
 imagealt: 
 ---
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
