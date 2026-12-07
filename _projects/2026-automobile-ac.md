@@ -168,6 +168,10 @@ $$
 \Delta \dot{Q}_c = \frac{8.4778 - 8.29}{8.29} = +2.27 \ \text{percent}
 $$
 
+$$
+\Delta r_p = -4.09 \ \text{percent}
+$$
+
 Evaporator pressure increases by 0.10475 bar, condenser decreases by 0.166 bar.
 
 | Quantity | R-134a | R-1234yf | Percent difference |
@@ -182,8 +186,5 @@ Evaporator pressure increases by 0.10475 bar, condenser decreases by 0.166 bar.
 | Compressor inlet volume flow (m³/h) | 10.19 | 11.67 | +14.50% |
 | Compressor pressure ratio | 3.64 | 3.49 | -4.09% |
 
-$$
-\% \, r_p = -4.09\%
-$$
 
 In order to account for our decreased refrigeration effect per unit mass, we need to circulate 33.65% more refrigerant. Thus, we increase volumetric flow into the compressor by 14.5%, requiring a displacement increase assuming all else remains the same. We also must supply 10.49% more power to the compressor, and our COP will drop by 9.48%. Our expansion valve will also need to be altered to account for increased flow rate. Thus, we must make changes to these components if we swap refrigerants.
