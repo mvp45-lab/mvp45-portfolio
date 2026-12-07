@@ -8,6 +8,8 @@ featured: false   # change to true to always show this project on your home page
 image: 
 imagealt: 
 ---
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
 # MAE 2210: Automobile Air-Conditioning System
 We are tasked with determining changes to be made to an automobile air conditioning system when switching from R-134a to R-1234yf while keeping evaporator temperature and cooling capacity the same. We are given:
 
