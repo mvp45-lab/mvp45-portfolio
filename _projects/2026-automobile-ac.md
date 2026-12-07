@@ -39,7 +39,7 @@ We assume:
 $$
 \begin{aligned}
 T_1 & =5^\circ\text{C}, \ \text{sat. vapor:} & P_1 &= 3.73 \ \text{bar} \\
-T_2 &= 50^\circ\text{C}, \ \text{sat. liquid:} & P_2 &= 13.02 \ \text{bar}
+T_3 &= 50^\circ\text{C}, \ \text{sat. liquid:} & P_3 = P_2 &= 13.02 \ \text{bar}
 \end{aligned}
 $$
 
@@ -110,11 +110,11 @@ $$
 
 | State | Description | P (bar abs) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
 |:---|:---|---:|:---:|---:|:---:|:---:|
-| 1 | Saturated vapor, compressor inlet | 3.731 | 5 | 366.52 | 1.5987 | 0.0482 |
-| 2s | Two-phase (x = 0.9722), isentropic outlet | 13.023 | 50 | 388.58 | 1.5987 | — |
-| 2 | Superheated vapor, actual compressor outlet | 13.023 | — | 395.94 | — | — |
-| 3 | Saturated liquid, condenser outlet | 13.023 | 50 | 269.85 | 1.2312 | — |
-| 4 | Two-phase (x = 0.3959), expansion valve outlet | 3.731 | 5 | 269.85 | — | — |
+| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.52 | 1.5987 | 0.0482 |
+| 2s | Two-phase (x = 0.9722), isentropic outlet | 13.02 | 50 | 388.58 | 1.5987 | — |
+| 2 | Superheated vapor, actual compressor outlet | 13.02 | — | 395.94 | — | — |
+| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.85 | 1.2312 | — |
+| 4 | Two-phase (x = 0.3959), expansion valve outlet | 3.73 | 5 | 269.85 | — | — |
 
 ## Part C: Calculate R-1234yf system performance
 
