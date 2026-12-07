@@ -9,6 +9,26 @@ image:
 imagealt: 
 ---
 # MAE 2210: Automobile Air-Conditioning System
+We are tasked with determining changes to be made to an automobile air conditioning system when switching from R-134a to R-1234yf while keeping evaporator temperature and cooling capacity the same. We are given:
+
+| Parameter | Specified value |
+|:---|:---|
+| Evaporator cooling capacity, $$\dot{Q}_e$$ | 6.50 kW |
+| Evaporator saturation temperature, $$T_e$$ | 5°C |
+| Condenser saturation temperature, $$T_c$$ | 50°C |
+| Compressor inlet superheat | 0 K |
+| Condenser outlet subcooling | 0 K |
+| Compressor isentropic efficiency, $$\eta_c$$ | 0.75 |
+| Expansion valve | Isenthalpic |
+
+We assume:
+- Steady-state operation.
+- Negligible pressure losses in the evaporator, condenser, and connecting lines.
+- Saturated vapor enters the compressor (zero suction superheat).
+- Saturated liquid leaves the condenser (zero liquid subcooling).
+- The expansion valve is isenthalpic: $$h_4 = h_3$$.
+- Compressor isentropic efficiency is 75% for both refrigerants.
+- Changes in kinetic and potential energy are negligible.
 
 ## Part A: Determine the R-1234yf operating pressures
 
