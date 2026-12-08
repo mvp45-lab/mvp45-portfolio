@@ -77,17 +77,17 @@ $$
 
 ---
 
-## 2. Design 1: Two-Panel Warren Truss
+### 2. Design 1: Two-Panel Warren Truss
 
 ### 2.1 Method of Joints
 Note: For our caclulations here, we consider each side to bear 30kN in accordance with our factor of safety of 2.
-#### Support Reactions
+## Support Reactions
 
 $$
 R_A = R_E = 15\text{kN}
 $$
 
-#### Loading Forces
+## Loading Forces
 
 $$
 F_A + F_{CA} = -2.5*6
@@ -105,7 +105,7 @@ $$
 F_E = F_{CE} = -7.5kN
 $$
 
-#### Joint A
+## Joint A
 
 $$
 AB\frac{1}{\sqrt{2}} = -7.5\text{kN}
@@ -125,7 +125,7 @@ AC = 7.5\text{kN}
 \ \text{(Tension)}  = CE \ \text{through symmetry}
 $$
 
-#### Joint B
+## Joint B
 
 $$
 BC\frac{1}{\sqrt{2}} = -AB\frac{1}{\sqrt{2}}
@@ -140,18 +140,18 @@ $$
 BD = -BC\frac{1}{\sqrt{2}} + AB\frac{1}{\sqrt{2}} = -15\text{kN} \ \text{(Compression)}
 $$
 
-#### Joint C
+## Joint C
 We don't even need to analyze joint C!
 
 ### 2.2 Unit-Load Method
 Apply a unit force -1kN at C:
-#### Unit-Load Reactions
+## Unit-Load Reactions
 
 $$
 R_A = R_E = 0.5\text{kN}
 $$
 
-#### Unit-Load Member Forces
+## Unit-Load Member Forces
 We can follow our calculations from last time but simply divide by 15!
 
 $$
@@ -170,7 +170,7 @@ $$
 n_{BD} = -1\text{kN}
 $$
 
-#### Deflection Calculation
+## Deflection Calculation
 
 $$
 \delta = \frac{1}{AE}\sum_i N_i n_i L_i
@@ -187,7 +187,7 @@ $$
 \frac{131.14\text{kN}\cdot\text{m}}{AE}
 $$
 
-#### Stress and Weight
+### Stress and Weight
 
 $$
 \sigma_{\max} = \frac{10.6067\text{kN}}{A}
@@ -199,17 +199,17 @@ $$
 
 ---
 
-## 3. Design 2: Three-Panel Warren Truss
+#### 3. Design 2: Three-Panel Warren Truss
 
 ### 3.1 Method of Joints
 
-#### Support Reactions
+## Support Reactions
 
 $$
 R_A = R_G = 15\text{kN}
 $$
 
-#### Loading Forces
+## Loading Forces
 
 $$
 F_A + F_{CA} = -10\text{kN} \ \text{We apply the same to E and G}
@@ -231,7 +231,7 @@ $$
 F_A = F_G = -5\text{kN}\,\quad F_C = F_E = -10\text{kN}
 $$
 
-#### Joint A
+## Joint A
 
 $$
 AB = \frac{\sqrt{13}}{3}*-10 = -12.019\text{kN}\ \text{(Compression)} = FG \ \text{through symmetry}
@@ -242,7 +242,7 @@ AC = -AB\frac{2}{\sqrt{13}} = 6.667\text{kN}
 \ \text{(Tension)} = EG\ \text{through symmetry}
 $$
 
-#### Joint B
+## Joint B
 
 $$
 BC\frac{3}{\sqrt{13}} = -AB\frac{3}{\sqrt{13}}
@@ -258,7 +258,7 @@ BD = -BC\frac{2}{\sqrt{13}} + AB\frac{2}{\sqrt{13}} = -13.333\text{kN}
 \ \text{(Compression)} = DF\ \text{through symmetry}
 $$
 
-#### Joint C
+## Joint C
 
 $$
 F_C = -10kN,\ \text{but} \ BC_y = 10\text{kN, so} \ CD = 0 = DE\ \text{through symmetry}
@@ -271,13 +271,13 @@ $$
 
 ### 3.2 Unit-Load Method
 Apply a unit load -1kN at D.
-#### Unit-Load Reactions
+## Unit-Load Reactions
 
 $$
 R_A = R_G = 0.5\text{kN}
 $$
 
-#### Unit-Load Member Forces
+## Unit-Load Member Forces
 Once again follow the patterns from last time, except CD and DE bear some load.
 
 $$
@@ -304,7 +304,7 @@ $$
 n_{CE} = 1\text{kN}
 $$
 
-#### Deflection Calculation
+## Deflection Calculation
 
 $$
 2\delta = \frac{1}{AE}\sum_i N_i n_i L_i
@@ -314,7 +314,7 @@ $$
 \delta = \frac{123.20\text{kN}\cdot\text{m}}{AE}
 $$
 
-#### Stress and Weight
+## Stress and Weight
 
 $$
 \sigma_{\max} = \frac{13.333\text{kN}}{A}
@@ -455,7 +455,7 @@ w_{\text{member}} =
 $$
 
 $$
-w_{\text{member}} = 52.38\,\text{N/m}
+w_{\text{member}} = 52.369\,\text{N/m}
 $$
 
 ### 5.2 Additional Joint Loads
@@ -479,21 +479,21 @@ $$
 
 $$
 F_B = F_F
-= 2(104.74) + 104.74
+= 2(94.41) + 104.74
 $$
 
 $$
-F_B = F_F = 299.56\,\text{N}
+F_B = F_F = 293.56\,\text{N}
 $$
 
 ### 5.3 Total Load and Reactions
 
 $$
-\sum W = 2803.2\,\text{N}
+\sum W = 2180.32\text{N}
 $$
 
 $$
-R_{AW} = R_{GW} = 1401.6\,\text{N}
+R_{AW} = R_{GW} = 1090.46\text{N}
 $$
 
 ### 5.4 Updated Member Forces
@@ -501,61 +501,67 @@ $$
 #### Joint A
 
 $$
-F_{AB} =
--\frac{\sqrt{3}}{2}
+AB =
+-\frac{\sqrt{13}}{3}
 \left(
-5 + \frac{1401.6 - 199.15}{1000}
+5 + \frac{1090.46 - 199.15}{1000}
 \right)
 $$
 
 $$
-F_{AB} = -7.0806\,\text{kN}
-\qquad \text{(Compression)}
+AB = -7.080\text{kN}
+\ \text{(Compression)} = FG
 $$
 
 $$
-F_{AC} = -F_{AB}\frac{2}{\sqrt{3}}
-$$
-
-$$
-F_{AC} = 3.9271\,\text{kN}
-\qquad \text{(Tension)}
+AC = -AB\frac{2}{\sqrt{13}} = 3.927\text{kN}
+\ \text{(Tension)} = EC
 $$
 
 #### Joint B
 
 $$
-F_{BD} =
-F_{AB}\frac{2}{\sqrt{3}}
--
-F_{BC}\frac{2}{\sqrt{3}}
+-AB\frac{3}{\sqrt{13}}-BC\frac{3}{\sqrt{13}}-/frac{293.56}{1000} = 0
 $$
 
 $$
-F_{BD} = -26.591\,\text{kN}
-\qquad \text{(Compression)}
+BC = 6.727 \text{kN}
+\ \text{(Tension)} = EF
+$$
+
+$$
+BD = AB\frac{2}{\sqrt{13}} - BC\frac{2}{\sqrt{13}} = -7.659\text{kN}
+\ \text{(Compression)} = DF
 $$
 
 #### Joint C
 
 $$
-F_{CD} = -0.239\,\text{kN}
-\qquad \text{(Compression)}
+CD\frac{3}{\sqrt{13}} + BC\frac{3}{\sqrt{13}} = 5 + \frac{398.3}{1000}
 $$
 
 $$
-F_{CE} = 7.772\,\text{kN}
-\qquad \text{(Tension)}
+CD = -0.239\text{kN}
+\ \text{(Compression)} = DE
+$$
+
+$$
+CE = AC + BC\frac{2}{\sqrt{13}} - CD\frac{2}{\sqrt{13}} =  7.792\text{kN}
+\ \text{(Tension)}
 $$
 
 ### 5.5 Final Stress Verification
 
 $$
-\sigma_{\max} = \frac{7.772 \times 10^3}{1989.86}
+\sigma_{\max} = \frac{7.792 \times 10^3}{1989.86}
 $$
 
 $$
-\sigma_{\max} = 3.91\,\text{MPa}
+\sigma_{\max} = 3.91\text{MPa}
+$$
+
+$$
+3.91\text{MPa} < 120\text{MPa}
 $$
 
 $$
@@ -565,44 +571,44 @@ $$
 ### 5.6 Final Buckling Verification
 
 $$
-P_{\text{cr}} = \frac{\pi^2 EI}{\ell^2}
+P_{\text{cr}} = \frac{\pi^2 EI}{\ell^2} = \frac{\pi^2 \times 70 \times 10^9}{4^2}I
 $$
 
 $$
-I = 3.948 \times 10^{-7}\,\text{m}^4
+I = 3.548 \times 10^{-7}\text{m}^4
 $$
 
 $$
-d = 51.85\,\text{mm}
-\approx 52\,\text{mm}
+d = 51.85\text{mm}
+\approx 52\text{mm}
 $$
 
 ### 5.7 Final Deflection Verification
 
 $$
-\delta = \frac{143.357\,\text{kN}\cdot\text{m}}{EA}
+\delta = \frac{143.357\text{kN}\cdot\text{m}}{EA}
 $$
 
 $$
-\delta = 0.000464\,\text{mm}
+\delta = 0.000964\text{m} = 0.964\text{mm}
 $$
 
 $$
-\delta < 25\,\text{mm}
+\delta < 25\text{mm}
 $$
 
 ### 5.8 Final Structural Weight
 
 $$
-W_{\text{side}} = 41.633 \cdot A \cdot 2.710
+W_{\text{side}} = 41.633 \cdot A \cdot 2710
 $$
 
 $$
-W_{\text{side}} = 239.6\,\text{kg}
+W_{\text{side}} = 239.6\text{kg}
 $$
 
 $$
-W_{\text{total}} = 472.2\,\text{kg}
+W_{\text{total}} = 479.2\text{kg}
 $$
 
 
