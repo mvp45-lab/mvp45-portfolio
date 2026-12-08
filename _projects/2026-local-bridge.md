@@ -3,14 +3,18 @@ layout: project
 title: Local Bridge
 description: Statics class design project for a local pedestrian bridge.
 technologies:
-  -N/A 
-featured: false   # change to true to always show this project on your home page
-image: 
-imagealt: 
+  - N/A
+featured: false
+image:
+imagealt:
 ---
+
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
 # Pedestrian Bridge Truss Design
-We are tasked with creating a local pedestrian bridge capable of spanning a 12m span with a 30kN distributed load. The bridge is to be pinned at one end and have a roller at the other. Our objective is to minimize the weight of the bridge while maintaining a factor of safety of two with regards to the parameters of our chose material.
+
+We are tasked with creating a local pedestrian bridge capable of spanning a 12m span with a 30kN distributed load. The bridge is to be pinned at one end and have a roller at the other. Our objective is to minimize the weight of the bridge while maintaining a factor of safety of two with regards to the parameters of our chosen material.
+
 ## 1. Initial Design Requirements
 
 ### Geometry and Loading
@@ -77,35 +81,37 @@ $$
 
 ---
 
-### 2. Design 1: Two-Panel Warren Truss
+## 2. Design 1: Two-Panel Warren Truss
 
 ### 2.1 Method of Joints
-Note: For our caclulations here, we consider each side to bear 30kN in accordance with our factor of safety of 2.
-## Support Reactions
+
+Note: For our calculations here, we consider each side to bear 30kN in accordance with our factor of safety of 2.
+
+### Support Reactions
 
 $$
 R_A = R_E = 15\text{kN}
 $$
 
-## Loading Forces
+### Loading Forces
 
 $$
-F_A + F_{CA} = -2.5*6
-$$
-
-$$
-F_A = F_{CA} = -7.5kN
+F_A + F_{CA} = -2.5(6)
 $$
 
 $$
-F_E + F_{CE} = -2.5*6
+F_A = F_{CA} = -7.5\text{kN}
 $$
 
 $$
-F_E = F_{CE} = -7.5kN
+F_E + F_{CE} = -2.5(6)
 $$
 
-## Joint A
+$$
+F_E = F_{CE} = -7.5\text{kN}
+$$
+
+### Joint A
 
 $$
 AB\frac{1}{\sqrt{2}} = -7.5\text{kN}
@@ -113,7 +119,7 @@ $$
 
 $$
 AB = -10.6067\text{kN}
-\ \text{(Compression)} = DE \ \text{through symmetry}
+\qquad \text{(Compression)} = DE \text{ through symmetry}
 $$
 
 $$
@@ -122,10 +128,10 @@ $$
 
 $$
 AC = 7.5\text{kN}
-\ \text{(Tension)}  = CE \ \text{through symmetry}
+\qquad \text{(Tension)} = CE \text{ through symmetry}
 $$
 
-## Joint B
+### Joint B
 
 $$
 BC\frac{1}{\sqrt{2}} = -AB\frac{1}{\sqrt{2}}
@@ -133,25 +139,31 @@ $$
 
 $$
 BC = 10.6067\text{kN}
-  \ \text{(Tension)} = CD \ \text{through symmetry}
+\qquad \text{(Tension)} = CD \text{ through symmetry}
 $$
 
 $$
-BD = -BC\frac{1}{\sqrt{2}} + AB\frac{1}{\sqrt{2}} = -15\text{kN} \ \text{(Compression)}
+BD = -BC\frac{1}{\sqrt{2}} + AB\frac{1}{\sqrt{2}}
+= -15\text{kN}
+\qquad \text{(Compression)}
 $$
 
-## Joint C
+### Joint C
+
 We don't even need to analyze joint C!
 
 ### 2.2 Unit-Load Method
-Apply a unit force -1kN at C:
-## Unit-Load Reactions
+
+Apply a unit force of -1kN at C.
+
+### Unit-Load Reactions
 
 $$
 R_A = R_E = 0.5\text{kN}
 $$
 
-## Unit-Load Member Forces
+### Unit-Load Member Forces
+
 We can follow our calculations from last time but simply divide by 15!
 
 $$
@@ -170,7 +182,7 @@ $$
 n_{BD} = -1\text{kN}
 $$
 
-## Deflection Calculation
+### Deflection Calculation
 
 $$
 \delta = \frac{1}{AE}\sum_i N_i n_i L_i
@@ -199,20 +211,21 @@ $$
 
 ---
 
-#### 3. Design 2: Three-Panel Warren Truss
+## 3. Design 2: Three-Panel Warren Truss
 
 ### 3.1 Method of Joints
 
-## Support Reactions
+### Support Reactions
 
 $$
 R_A = R_G = 15\text{kN}
 $$
 
-## Loading Forces
+### Loading Forces
 
 $$
-F_A + F_{CA} = -10\text{kN} \ \text{We apply the same to E and G}
+F_A + F_{CA} = -10\text{kN}
+\qquad \text{We apply the same to E and G}
 $$
 
 $$
@@ -228,21 +241,25 @@ F_{CE} = F_{EC} = -5\text{kN}
 $$
 
 $$
-F_A = F_G = -5\text{kN}\,\quad F_C = F_E = -10\text{kN}
+F_A = F_G = -5\text{kN}
+\qquad F_C = F_E = -10\text{kN}
 $$
 
-## Joint A
+### Joint A
 
 $$
-AB = \frac{\sqrt{13}}{3}*-10 = -12.019\text{kN}\ \text{(Compression)} = FG \ \text{through symmetry}
+AB = \frac{\sqrt{13}}{3}(-10)
+= -12.019\text{kN}
+\qquad \text{(Compression)} = FG \text{ through symmetry}
 $$
 
 $$
-AC = -AB\frac{2}{\sqrt{13}} = 6.667\text{kN}
-\ \text{(Tension)} = EG\ \text{through symmetry}
+AC = -AB\frac{2}{\sqrt{13}}
+= 6.667\text{kN}
+\qquad \text{(Tension)} = EG \text{ through symmetry}
 $$
 
-## Joint B
+### Joint B
 
 $$
 BC\frac{3}{\sqrt{13}} = -AB\frac{3}{\sqrt{13}}
@@ -250,34 +267,40 @@ $$
 
 $$
 BC = 12.019\text{kN}
-\ \text{(Tension)} = EF\ \text{through symmetry}
+\qquad \text{(Tension)} = EF \text{ through symmetry}
 $$
 
 $$
-BD = -BC\frac{2}{\sqrt{13}} + AB\frac{2}{\sqrt{13}} = -13.333\text{kN}
-\ \text{(Compression)} = DF\ \text{through symmetry}
+BD = -BC\frac{2}{\sqrt{13}} + AB\frac{2}{\sqrt{13}}
+= -13.333\text{kN}
+\qquad \text{(Compression)} = DF \text{ through symmetry}
 $$
 
-## Joint C
+### Joint C
 
 $$
-F_C = -10kN,\ \text{but} \ BC_y = 10\text{kN, so} \ CD = 0 = DE\ \text{through symmetry}
+F_C = -10\text{kN}, \quad BC_y = 10\text{kN}
+\qquad \text{so} \quad CD = 0 = DE \text{ through symmetry}
 $$
 
 $$
-CE = BC\frac{2}{\sqrt{13}} + AC = 13.333\text{kN}
-\ \text{(Tension)}
+CE = BC\frac{2}{\sqrt{13}} + AC
+= 13.333\text{kN}
+\qquad \text{(Tension)}
 $$
 
 ### 3.2 Unit-Load Method
-Apply a unit load -1kN at D.
-## Unit-Load Reactions
+
+Apply a unit load of -1kN at D.
+
+### Unit-Load Reactions
 
 $$
 R_A = R_G = 0.5\text{kN}
 $$
 
-## Unit-Load Member Forces
+### Unit-Load Member Forces
+
 Once again follow the patterns from last time, except CD and DE bear some load.
 
 $$
@@ -304,7 +327,7 @@ $$
 n_{CE} = 1\text{kN}
 $$
 
-## Deflection Calculation
+### Deflection Calculation
 
 $$
 2\delta = \frac{1}{AE}\sum_i N_i n_i L_i
@@ -314,7 +337,7 @@ $$
 \delta = \frac{123.20\text{kN}\cdot\text{m}}{AE}
 $$
 
-## Stress and Weight
+### Stress and Weight
 
 $$
 \sigma_{\max} = \frac{13.333\text{kN}}{A}
@@ -377,239 +400,184 @@ $$
 $$
 
 $$
-\delta \leq 0.025\,\text{m}
+\delta \leq 0.025\text{m}
 $$
 
-### 4.5 Steel
+### 4.5 Design 1: Steel
 
-#### Design 1
+Using steel with:
 
 $$
-A = 18{,}534.16\,\text{mm}^2
+E = 200\times10^9\text{Pa}
 $$
 
 $$
-W = 5{,}046\,\text{kg}
+\rho = 7800\text{kg/m}^3
 $$
 
-#### Design 2
+#### Stress Sizing
 
 $$
-A = 11{,}653.84\,\text{mm}^2
+A = \frac{10.6067\times10^3}{250\times10^6}
 $$
 
-$$
-W = 3{,}814.4\,\text{kg}
-$$
-
-### 4.6 Aluminum (6061-T6)
-
-#### Design 1
+#### Buckling Sizing
 
 $$
-A = 3{,}194.0\,\text{mm}^2
+I = \frac{15\times10^3(6)^2}{\pi^2(200\times10^9)}
 $$
 
+#### Deflection Sizing
+
 $$
-W = 2{,}297.0\,\text{kg}
+A = \frac{131.14\times10^3}{200\times10^9(0.025)}
 $$
 
-#### Design 2
+#### Selected Cross-Section
 
 $$
-A = 1{,}989.86\,\text{mm}^2
+I = \frac{\pi d^4}{64}
 $$
 
 $$
-W = 722.3\,\text{kg}
+A = 18534.16\text{mm}^2
 $$
-
-### 4.7 Selected Design
 
-Design 2 using aluminum was selected as the most efficient configuration.
+#### Total Weight
 
 $$
-A = 1{,}989.86\,\text{mm}^2
+W = 7800(34.971)A
 $$
 
 $$
-d = 50.36\,\text{mm}
+W = 5046\text{kg}
 $$
-
----
-
-## 5. Final Design: Self-Loading Analysis
-
-### 5.1 Member Self-Weight
 
-The self-weight of each member is distributed to its joints.
+### 4.6 Design 2: Steel
 
-$$
-w_{\text{member}} = \rho A g
-$$
+Using steel with:
 
 $$
-w_{\text{member}} =
-\frac{1969.86}{1000^2}
-(2710)(9.81)
+E = 200\times10^9\text{Pa}
 $$
 
 $$
-w_{\text{member}} = 52.369\,\text{N/m}
+\rho = 7800\text{kg/m}^3
 $$
 
-### 5.2 Additional Joint Loads
-
-$$
-F_A = F_G = 104.74 + 94.41
-$$
+#### Stress Sizing
 
 $$
-F_A = F_G = 199.15\,\text{N}
+A = \frac{13.333\times10^3}{250\times10^6}
 $$
 
-$$
-F_C = F_D = F_E
-= 2(104.74) + 2(94.41)
-$$
+#### Buckling Sizing
 
 $$
-F_C = F_D = F_E = 398.3\,\text{N}
+I = \frac{250\times10^3(4)^2}{\pi^2(200\times10^9)}
 $$
 
-$$
-F_B = F_F
-= 2(94.41) + 104.74
-$$
+#### Deflection Sizing
 
 $$
-F_B = F_F = 293.56\,\text{N}
+A = \frac{232.20\times10^3}{200\times10^9(0.025)}
 $$
 
-### 5.3 Total Load and Reactions
+#### Selected Cross-Section
 
 $$
-\sum W = 2180.32\text{N}
+I = \frac{\pi d^4}{64}
 $$
 
 $$
-R_{AW} = R_{GW} = 1090.46\text{N}
+A = 1165.84\text{mm}^2
 $$
 
-### 5.4 Updated Member Forces
+#### Total Weight
 
-#### Joint A
-
-$$
-AB =
--\frac{\sqrt{13}}{3}
-\left(
-5 + \frac{1090.46 - 199.15}{1000}
-\right)
-$$
-
 $$
-AB = -7.080\text{kN}
-\ \text{(Compression)} = FG
+W = 7800(41.633)A
 $$
 
 $$
-AC = -AB\frac{2}{\sqrt{13}} = 3.927\text{kN}
-\ \text{(Tension)} = EC
+W = 381.4\text{kg}
 $$
 
-#### Joint B
+### 4.7 Design 1: Aluminum (6061-T6)
 
-$$
--AB\frac{3}{\sqrt{13}}-BC\frac{3}{\sqrt{13}}-/frac{293.56}{1000} = 0
-$$
+Using aluminum with:
 
 $$
-BC = 6.727 \text{kN}
-\ \text{(Tension)} = EF
+E = 70\times10^9\text{Pa}
 $$
 
 $$
-BD = AB\frac{2}{\sqrt{13}} - BC\frac{2}{\sqrt{13}} = -7.659\text{kN}
-\ \text{(Compression)} = DF
+\rho = 2710\text{kg/m}^3
 $$
 
-#### Joint C
+#### Stress Sizing
 
 $$
-CD\frac{3}{\sqrt{13}} + BC\frac{3}{\sqrt{13}} = 5 + \frac{398.3}{1000}
+A = \frac{10.6067\times10^3}{220\times10^6}
 $$
 
-$$
-CD = -0.239\text{kN}
-\ \text{(Compression)} = DE
-$$
+#### Buckling Sizing
 
 $$
-CE = AC + BC\frac{2}{\sqrt{13}} - CD\frac{2}{\sqrt{13}} =  7.792\text{kN}
-\ \text{(Tension)}
+I = \frac{15\times10^3(6)^2}{\pi^2(70\times10^9)}
 $$
 
-### 5.5 Final Stress Verification
+#### Deflection Sizing
 
 $$
-\sigma_{\max} = \frac{7.792 \times 10^3}{1989.86}
+A = \frac{131.14\times10^3}{70\times10^9(0.025)}
 $$
 
-$$
-\sigma_{\max} = 3.91\text{MPa}
-$$
+#### Selected Cross-Section
 
 $$
-3.91\text{MPa} < 120\text{MPa}
+I = \frac{\pi d^4}{64}
 $$
 
 $$
-\sigma_{\max} < \sigma_{\text{allow}}
+A = 3194.0\text{mm}^2
 $$
-
-### 5.6 Final Buckling Verification
 
-$$
-P_{\text{cr}} = \frac{\pi^2 EI}{\ell^2} = \frac{\pi^2 \times 70 \times 10^9}{4^2}I
-$$
+#### Total Weight
 
 $$
-I = 3.548 \times 10^{-7}\text{m}^4
+W = 2710(34.971)A
 $$
 
 $$
-d = 51.85\text{mm}
-\approx 52\text{mm}
+W = 2297.0\text{kg}
 $$
 
-### 5.7 Final Deflection Verification
+### 4.8 Design 2: Aluminum (6061-T6)
 
-$$
-\delta = \frac{143.357\text{kN}\cdot\text{m}}{EA}
-$$
+Using aluminum with:
 
 $$
-\delta = 0.000964\text{m} = 0.964\text{mm}
+E = 70\times10^9\text{Pa}
 $$
 
 $$
-\delta < 25\text{mm}
+\rho = 2710\text{kg/m}^3
 $$
 
-### 5.8 Final Structural Weight
+#### Stress Sizing
 
 $$
-W_{\text{side}} = 41.633 \cdot A \cdot 2710
+A = \frac{13.333\times10^3}{240\times10^6}
 $$
 
-$$
-W_{\text{side}} = 239.6\text{kg}
-$$
+#### Buckling Sizing
 
 $$
-W_{\text{total}} = 479.2\text{kg}
+I = \frac{250\times10^3(4)^2}{\pi^2(70\times10^9)}
 $$
 
+#### Deflection Sizing
 
-
+$$
+A = \frac{232.20\times10^3}{70\times10^9(0.025
