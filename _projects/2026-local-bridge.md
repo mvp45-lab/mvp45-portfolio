@@ -79,11 +79,17 @@ $$
 W = \rho A \sum_i L_i
 $$
 
+Thus we propose two warren trusses: one two-panel and one three-panel.
+
+![Truss Configuration Comparison](/assets/images/Statics/Comparison.png)
+
 ---
 
 ## 2. Design 1: Two-Panel Warren Truss
 
 ### 2.1 Method of Joints
+
+![Truss FBD — Design 1](/assets/images/Statics/FBD1.png)
 
 Note: For our calculations here, we consider each side to bear 30kN in accordance with our factor of safety of 2.
 
@@ -113,6 +119,8 @@ $$
 
 ### Joint A
 
+![Joint A FBD — Design 1](/assets/images/Statics/1A.png)
+
 $$
 AB\frac{1}{\sqrt{2}} = -7.5\text{kN}
 $$
@@ -132,6 +140,8 @@ AC = 7.5\text{kN}
 $$
 
 ### Joint B
+
+![Joint B FBD — Design 1](/assets/images/Statics/1B.png)
 
 $$
 BC\frac{1}{\sqrt{2}} = -AB\frac{1}{\sqrt{2}}
@@ -155,6 +165,8 @@ We don't even need to analyze joint C!
 ### 2.2 Unit-Load Method
 
 Apply a unit force of -1kN at C.
+
+![Unit-Load FBD — Design 1](/assets/images/Statics/FBD1U.png)
 
 ### Unit-Load Reactions
 
@@ -215,6 +227,8 @@ $$
 
 ### 3.1 Method of Joints
 
+![Truss FBD — Design 2](/assets/images/Statics/FBD2.png)
+
 ### Support Reactions
 
 $$
@@ -247,6 +261,8 @@ $$
 
 ### Joint A
 
+![Joint A FBD — Design 2](/assets/images/Statics/2A.png)
+
 $$
 AB = \frac{\sqrt{13}}{3}(-10)
 = -12.019\text{kN}
@@ -260,6 +276,8 @@ AC = -AB\frac{2}{\sqrt{13}}
 $$
 
 ### Joint B
+
+![Joint B FBD — Design 2](/assets/images/Statics/2B.png)
 
 $$
 BC\frac{3}{\sqrt{13}} = -AB\frac{3}{\sqrt{13}}
@@ -278,6 +296,8 @@ $$
 
 ### Joint C
 
+![Joint C FBD — Design 2](/assets/images/Statics/2C.png)
+
 $$
 F_C = -10\text{kN}, \quad BC_y = 10\text{kN}
 \qquad \text{so} \quad CD = 0 = DE \text{ through symmetry}
@@ -292,6 +312,8 @@ $$
 ### 3.2 Unit-Load Method
 
 Apply a unit load of -1kN at D.
+
+![Unit-Load FBD — Design 2](/assets/images/Statics/FBD2U.png)
 
 ### Unit-Load Reactions
 
@@ -683,63 +705,50 @@ $$
 
 #### Joint A
 
+![Joint A FBD — Self-Weight](/assets/images/Statics/3A.png)
+
 $$
-AB =
--\frac{\sqrt{13}}{3}
-\left(
-5 + \frac{1090.46 - 199.15}{1000}
-\right)
+AB = -\frac{\sqrt{13}}{3} \left(5 + \frac{1090.46 - 199.15}{1000}\right)
 $$
 
 $$
-AB = -7.080\text{kN}
-\qquad \text{(Compression)} = FG
+AB = -7.080\text{kN} \ \text{(Compression)} = FG
 $$
 
 $$
-AC = -AB\frac{2}{\sqrt{13}}
-= 3.927\text{kN}
-\qquad \text{(Tension)} = EC
+AC = -AB\frac{2}{\sqrt{13}} = 3.927\text{kN} \ \text{(Tension)} = EC
 $$
 
 #### Joint B
 
+![Joint B FBD — Self-Weight](/assets/images/Statics/3B.png)
+
 $$
--AB\frac{3}{\sqrt{13}}
--BC\frac{3}{\sqrt{13}}
--\frac{293.56}{1000} = 0
+-AB\frac{3}{\sqrt{13}} -BC\frac{3}{\sqrt{13}} -\frac{293.56}{1000} = 0
 $$
 
 $$
-BC = 6.727\text{kN}
-\qquad \text{(Tension)} = EF
+BC = 6.727\text{kN} \ \text{(Tension)} = EF
 $$
 
 $$
-BD = AB\frac{2}{\sqrt{13}}
-- BC\frac{2}{\sqrt{13}}
-= -7.659\text{kN}
-\qquad \text{(Compression)} = DF
+BD = AB\frac{2}{\sqrt{13}} - BC\frac{2}{\sqrt{13}} = -7.659\text{kN} \ \text{(Compression)} = DF
 $$
 
 #### Joint C
 
+![Joint C FBD — Self-Weight](/assets/images/Statics/3C.png)
+
 $$
-CD\frac{3}{\sqrt{13}}
-+ BC\frac{3}{\sqrt{13}}
-= 5 + \frac{398.3}{1000}
+CD\frac{3}{\sqrt{13}} + BC\frac{3}{\sqrt{13}} = 5 + \frac{398.3}{1000}
 $$
 
 $$
-CD = -0.239\text{kN}
-\qquad \text{(Compression)} = DE
+CD = -0.239\text{kN} \ \text{(Compression)} = DE
 $$
 
 $$
-CE = AC + BC\frac{2}{\sqrt{13}}
-- CD\frac{2}{\sqrt{13}}
-= 7.792\text{kN}
-\qquad \text{(Tension)}
+CE = AC + BC\frac{2}{\sqrt{13}} - CD\frac{2}{\sqrt{13}} = 7.792\text{kN} \ \text{(Tension)}
 $$
 
 ### 5.5 Final Stress Verification
@@ -763,10 +772,7 @@ $$
 ### 5.6 Final Buckling Verification
 
 $$
-P_{\text{cr}} =
-\frac{\pi^2 EI}{\ell^2}
-=
-\frac{\pi^2(70\times10^9)}{4^2}I
+P_{\text{cr}} = \frac{\pi^2 EI}{\ell^2} = \frac{\pi^2(70\times10^9)}{4^2}I
 $$
 
 $$
@@ -774,8 +780,7 @@ I = 3.548\times10^{-7}\text{m}^4
 $$
 
 $$
-d = 51.85\text{mm}
-\approx 52\text{mm}
+d = 51.85\text{mm,} \quad \text{approx} \ 52 \text{mm}
 $$
 
 ### 5.7 Final Deflection Verification
@@ -806,3 +811,9 @@ $$
 $$
 W_{\text{total}} = 479.2\text{kg}
 $$
+
+### Final Drawing
+
+![Final Bridge Drawing and Cross-Section](/assets/images/Statics/Final.png)
+
+When engineering, we must consider we make some assumptions. We assume ideal pin-pin behavior, no thermal influence, the weight of the deck is accounted for in the 30kN requirement, and that the manufacturing of our 52mm aluminum rods is feasible. If all these factors are negligible or accounted for in our factor of safety and design requirements, then we may proceed with construction of our pedestrian bridge.
