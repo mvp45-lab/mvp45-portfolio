@@ -412,45 +412,46 @@ E = 200\times10^9\text{Pa}
 $$
 
 $$
-\rho = 7800\text{kg/m}^3
+\rho = 7860\text{kg/m}^3
 $$
 
 #### Stress Sizing
 
 $$
-A = \frac{10.6067\times10^3}{250\times10^6}
+A = \frac{10.6067\times10^3}{250\times10^6} = 42.427 \text{mm}^2
 $$
 
 #### Buckling Sizing
 
 $$
-I = \frac{15\times10^3(6)^2}{\pi^2(200\times10^9)}
+I = \frac{15\times10^3(6)^2}{\pi^2(200\times10^9)} = 2.736 \times 10^-7 \text{m}^4
 $$
 
 #### Deflection Sizing
 
 $$
-A = \frac{131.14\times10^3}{200\times10^9(0.025)}
+A = \frac{131.14\times10^3}{200\times10^9(0.025)} = 26.23 \text{mm}^2
 $$
 
 #### Selected Cross-Section
+Limited by buckling.
 
 $$
 I = \frac{\pi d^4}{64}
 $$
 
 $$
-A = 18534.16\text{mm}^2
+A = 1854.116\text{mm}^2
 $$
 
 #### Total Weight
 
 $$
-W = 7800(34.971)A
+W = 7860(34.971)A
 $$
 
 $$
-W = 5046\text{kg}
+W = 509.6\text{kg}
 $$
 
 ### 4.6 Design 2: Steel
@@ -462,41 +463,42 @@ E = 200\times10^9\text{Pa}
 $$
 
 $$
-\rho = 7800\text{kg/m}^3
+\rho = 7860\text{kg/m}^3
 $$
 
 #### Stress Sizing
 
 $$
-A = \frac{13.333\times10^3}{250\times10^6}
+A = \frac{13.333\times10^3}{250\times10^6} = 53.332 \text{mm}^2
 $$
 
 #### Buckling Sizing
 
 $$
-I = \frac{250\times10^3(4)^2}{\pi^2(200\times10^9)}
+I = \frac{13.333\times10^3(4)^2}{\pi^2(200\times10^9)} = 1.081 \times 10^-7 \text{m}^4
 $$
 
 #### Deflection Sizing
 
 $$
-A = \frac{232.20\times10^3}{200\times10^9(0.025)}
+A = \frac{123.2\times10^3}{200\times10^9(0.025)} = 24.64 \text{mm}^2
 $$
 
 #### Selected Cross-Section
+Limited by buckling.
 
 $$
 I = \frac{\pi d^4}{64}
 $$
 
 $$
-A = 1165.84\text{mm}^2
+A = 1165.384\text{mm}^2
 $$
 
 #### Total Weight
 
 $$
-W = 7800(41.633)A
+W = 7860(41.633)A
 $$
 
 $$
@@ -518,29 +520,30 @@ $$
 #### Stress Sizing
 
 $$
-A = \frac{10.6067\times10^3}{220\times10^6}
+A = \frac{10.6067\times10^3}{240\times10^6} = 44.195 \text{mm}^2
 $$
 
 #### Buckling Sizing
 
 $$
-I = \frac{15\times10^3(6)^2}{\pi^2(70\times10^9)}
+I = \frac{15\times10^3(6)^2}{\pi^2(70\times10^9)} = 3.474 \times 10^-7 \text{m}^4
 $$
 
 #### Deflection Sizing
 
 $$
-A = \frac{131.14\times10^3}{70\times10^9(0.025)}
+A = \frac{131.14\times10^3}{70\times10^9(0.025)} = 74.94 \text{mm}^2
 $$
 
 #### Selected Cross-Section
+Limited by buckling.
 
 $$
 I = \frac{\pi d^4}{64}
 $$
 
 $$
-A = 3194.0\text{mm}^2
+A = 3134.0\text{mm}^2
 $$
 
 #### Total Weight
@@ -550,7 +553,7 @@ W = 2710(34.971)A
 $$
 
 $$
-W = 2297.0\text{kg}
+W = 297.0\text{kg}
 $$
 
 ### 4.8 Design 2: Aluminum (6061-T6)
@@ -568,29 +571,30 @@ $$
 #### Stress Sizing
 
 $$
-A = \frac{13.333\times10^3}{240\times10^6}
+A = \frac{13.333\times10^3}{240\times10^6} = 55.55 \text{mm}^2
 $$
 
 #### Buckling Sizing
 
 $$
-I = \frac{250\times10^3(4)^2}{\pi^2(70\times10^9)}
+I = \frac{13.333\times10^3(4)^2}{\pi^2(70\times10^9)} = 3.088 \times 10^-7 \text{m}^4
 $$
 
 #### Deflection Sizing
 
 $$
-A = \frac{232.20\times10^3}{70\times10^9(0.025)}
+A = \frac{123.2\times10^3}{70\times10^9(0.025)} = 70.40 \text{mm}^2
 $$
 
 #### Selected Cross-Section
+Limited by buckling.
 
 $$
 I = \frac{\pi d^4}{64}
 $$
 
 $$
-A = 1989.86\text{mm}^2
+A = 1969.86\text{mm}^2
 $$
 
 #### Total Weight
