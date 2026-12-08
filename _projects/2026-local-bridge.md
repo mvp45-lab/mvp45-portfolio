@@ -10,7 +10,7 @@ imagealt:
 ---
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 # Pedestrian Bridge Truss Design
-
+We are tasked with creating a local pedestrian bridge capable of spanning a 12m span with a 30kN distributed load. The bridge is to be pinned at one end and have a roller at the other. Our objective is to minimize the weight of the bridge while maintaining a factor of safety of two with regards to the parameters of our chose material.
 ## 1. Initial Design Requirements
 
 ### Geometry and Loading
@@ -18,11 +18,11 @@ imagealt:
 The bridge must satisfy the following requirements:
 
 $$
-L = 12\,\text{m}, \qquad h = 3\,\text{m}, \qquad b = 2\,\text{m}
+L = 12\text{m} \qquad h = 2-3\text{m} \qquad \text{width} = 2\text{m}
 $$
 
 $$
-F_{\text{total}} = 30\,\text{kN}
+F_{\text{total}} = 30\text{kN}
 $$
 
 $$
@@ -30,7 +30,7 @@ $$
 $$
 
 $$
-\delta_{\max} = 25\,\text{mm}
+\delta_{\max} = 25\text{mm}
 $$
 
 The load is distributed symmetrically between the two longitudinal trusses:
@@ -38,7 +38,7 @@ The load is distributed symmetrically between the two longitudinal trusses:
 $$
 F_{\text{truss}} = \frac{F_{\text{total}}}{2}
 = \frac{30}{2}
-= 15\,\text{kN}
+= 15\text{kN}
 $$
 
 For the uniformly distributed load:
@@ -46,7 +46,7 @@ For the uniformly distributed load:
 $$
 q = \frac{F_{\text{total}}}{L}
 = \frac{30}{12}
-= 2.5\,\text{kN/m}
+= 2.5\text{kN/m}
 $$
 
 ### Governing Equations
@@ -77,76 +77,97 @@ $$
 
 ---
 
-## 2. Design 1: Four-Panel Truss
+## 2. Design 1: Two-Panel Warren Truss
 
 ### 2.1 Method of Joints
-
+Note: For our caclulations here, we consider each side to bear 30kN in accordance with our factor of safety of 2.
 #### Support Reactions
 
 $$
-R_A = R_E = 15\,\text{kN}
+R_A = R_E = 15\text{kN}
+$$
+
+#### Loading Forces
+
+$$
+F_A + F_{CA} = -2.5*6
+$$
+
+$$
+F_A = F_{CA} = -7.5kN
+$$
+
+$$
+F_E + F_{CE} = -2.5*6
+$$
+
+$$
+F_E = F_{CE} = -7.5kN
 $$
 
 #### Joint A
 
 $$
-F_{AB} = -10.6067\,\text{kN}
-\qquad \text{(Compression)}
+AB\frac{1}{\sqrt{2}} = -7.5\text{kN}
 $$
 
 $$
-F_{AC} = 7.5\,\text{kN}
-\qquad \text{(Tension)}
+AB = -10.6067\text{kN}
+\ \text{(Compression)} = DE \ \text{through symmetry}
+$$
+
+$$
+AC = -AB\frac{1}{\sqrt{2}}
+$$
+
+$$
+AC = 7.5\text{kN}
+\ \text{(Tension)}  = CE \ \text{through symmetry}
 $$
 
 #### Joint B
 
 $$
-F_{BD} = -15\,\text{kN}
-\qquad \text{(Compression)}
+BC\frac{1}{\sqrt{2}} = -AB\frac{1}{\sqrt{2}}
+$$
+
+$$
+BC = 10.6067\text{kN}
+  \ \text{(Tension)} = CD \ \text{through symmetry}
+$$
+
+$$
+BD = -BC\frac{1}{\sqrt{2}} + AB\frac{1}{\sqrt{2}} = -15\text{kN} \ \text{(Compression)}
 $$
 
 #### Joint C
-
-$$
-F_{BC} = 10.6067\,\text{kN}
-\qquad \text{(Tension)}
-$$
-
-#### Symmetry
-
-$$
-F_{CD} = F_{BC}
-= 10.6067\,\text{kN}
-\qquad \text{(Tension)}
-$$
-
----
+We don't even need to analyze joint C!
 
 ### 2.2 Unit-Load Method
-
+Apply a unit force -1kN at C:
 #### Unit-Load Reactions
 
 $$
-R_A = R_E = 0.5\,\text{kN}
+R_A = R_E = 0.5\text{kN}
 $$
 
 #### Unit-Load Member Forces
+We can follow our calculations from last time but simply divide by 15!
 
 $$
-n_{AB} = n_{DE} = -0.707\,\text{kN}
-$$
-
-$$
-n_{AC} = n_{CE} = 0.5\,\text{kN}
+n_{AB} = n_{DE} = -0.707\text{kN}
 $$
 
 $$
-n_{BC} = n_{CD} = -0.707\,\text{kN}
+n_{AC} = n_{CE} = 0.5\text{kN}
 $$
 
 $$
-n_{BD} = -1\,\text{kN}
+n_{BC} = n_{CD} = -0.707\text{kN}
+$$
+
+$$
+n_{BD} = -1\text{kN}
 $$
 
 #### Deflection Calculation
@@ -156,153 +177,158 @@ $$
 $$
 
 $$
-\delta = \frac{262.28\,\text{kN}\cdot\text{m}}{AE}
+\delta = \frac{262.28\text{kN}\cdot\text{m}}{AE}
 $$
 
 Accounting for the factor of 2:
 
 $$
 \delta_{\text{design}} =
-\frac{131.14\,\text{kN}\cdot\text{m}}{AE}
+\frac{131.14\text{kN}\cdot\text{m}}{AE}
 $$
 
 #### Stress and Weight
 
 $$
-\sigma_{\max} = \frac{10.6067\,\text{kN}}{A}
+\sigma_{\max} = \frac{10.6067\text{kN}}{A}
 $$
 
 $$
-W = 34.971\,\rho A
+W = \rho A \sum L_i = 34.971\rho A
 $$
 
 ---
 
-## 3. Design 2: Six-Panel Warren Truss
+## 3. Design 2: Three-Panel Warren Truss
 
 ### 3.1 Method of Joints
 
 #### Support Reactions
 
 $$
-R_A = R_G = 15\,\text{kN}
+R_A = R_G = 15\text{kN}
+$$
+
+#### Loading Forces
+
+$$
+F_A + F_{CA} = -10\text{kN} \ \text{We apply the same to E and G}
+$$
+
+$$
+F_A = F_{CA} = F_G = F_{EG} = -5\text{kN}
+$$
+
+$$
+F_{CE} + F_{EC} = -10\text{kN}
+$$
+
+$$
+F_{CE} = F_{EC} = -5\text{kN}
+$$
+
+$$
+F_A = F_G = -5\text{kN}\,\quad F_C = F_E = -10\text{kN}
 $$
 
 #### Joint A
 
 $$
-F_{AB} = -12.041\,\text{kN}
-\qquad \text{(Compression)}
+AB = \frac{\sqrt{13}}{3}*-10 = -12.019\text{kN}\ \text{(Compression)} = FG \ \text{through symmetry}
 $$
 
 $$
-F_{AC} = 6.667\,\text{kN}
-\qquad \text{(Tension)}
+AC = -AB\frac{2}{\sqrt{13}} = 6.667\text{kN}
+\ \text{(Tension)} = EG\ \text{through symmetry}
 $$
 
 #### Joint B
 
 $$
-F_{BC} = 12.041\,\text{kN}
-\qquad \text{(Tension)}
+BC\frac{3}{\sqrt{13}} = -AB\frac{3}{\sqrt{13}}
 $$
 
 $$
-F_{BD} = -17.333\,\text{kN}
-\qquad \text{(Compression)}
+BC = 12.019\text{kN}
+\ \text{(Tension)} = EF\ \text{through symmetry}
+$$
+
+$$
+BD = -BC\frac{2}{\sqrt{13}} + AB\frac{2}{\sqrt{13}} = -13.333\text{kN}
+\ \text{(Compression)} = DF\ \text{through symmetry}
 $$
 
 #### Joint C
 
 $$
-F_{CE} = 13.333\,\text{kN}
-\qquad \text{(Tension)}
+F_C = -10kN,\ \text{but} \ BC_y = 10\text{kN, so} \ CD = 0 = DE\ \text{through symmetry}
 $$
 
 $$
-F_{CD} = F_{DE} = -10\,\text{kN}
-\qquad \text{(Compression)}
+CE = BC\frac{2}{\sqrt{13}} + AC = 13.333\text{kN}
+\ \text{(Tension)}
 $$
-
-#### Symmetry
-
-$$
-F_{FG} = F_{AB}
-$$
-
-$$
-F_{EF} = F_{BC}
-$$
-
-$$
-F_{EG} = F_{AC}
-$$
-
-$$
-F_{DF} = F_{BD}
-$$
-
----
 
 ### 3.2 Unit-Load Method
-
+Apply a unit load -1kN at D.
 #### Unit-Load Reactions
 
 $$
-R_A = R_G = 0.5\,\text{kN}
+R_A = R_G = 0.5\text{kN}
 $$
 
 #### Unit-Load Member Forces
+Once again follow the patterns from last time, except CD and DE bear some load.
 
 $$
-n_{AB} = n_{FG} = -0.601\,\text{kN}
-$$
-
-$$
-n_{BC} = n_{EF} = 0.601\,\text{kN}
+n_{AB} = n_{FG} = -0.601\text{kN}
 $$
 
 $$
-n_{AC} = n_{EG} = 0.333\,\text{kN}
+n_{BC} = n_{EF} = 0.601\text{kN}
 $$
 
 $$
-n_{BD} = n_{DF} = -0.667\,\text{kN}
+n_{AC} = n_{EG} = 0.333\text{kN}
 $$
 
 $$
-n_{CD} = n_{DE} = -0.601\,\text{kN}
+n_{BD} = n_{DF} = -0.667\text{kN}
 $$
 
 $$
-n_{CE} = 1\,\text{kN}
+n_{CD} = n_{DE} = -0.601\text{kN}
+$$
+
+$$
+n_{CE} = 1\text{kN}
 $$
 
 #### Deflection Calculation
 
 $$
-\delta = \frac{1}{AE}\sum_i N_i n_i L_i
+2\delta = \frac{1}{AE}\sum_i N_i n_i L_i
 $$
 
 $$
-\delta = \frac{232.20\,\text{kN}\cdot\text{m}}{AE}
+\delta = \frac{123.20\text{kN}\cdot\text{m}}{AE}
 $$
 
 #### Stress and Weight
 
 $$
-\sigma_{\max} = \frac{13.333\,\text{kN}}{A}
+\sigma_{\max} = \frac{13.333\text{kN}}{A}
 $$
 
 $$
-W = 41.633\,\rho A
+W = 41.633\rho A
 $$
 
 ---
 
 ## 4. Material and Design Comparison
 
-The objective is to minimize the total weight of the truss while satisfying the stress, buckling, and deflection requirements.
+The objective is to minimize the total weight of the truss while satisfying the stress, buckling, and deflection requirements. We select a cylindrical rod for its simplicity of calculation and availability as stock.
 
 ### 4.1 Cross-Sectional Properties
 
