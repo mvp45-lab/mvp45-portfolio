@@ -580,4 +580,225 @@ $$
 #### Deflection Sizing
 
 $$
-A = \frac{232.20\times10^3}{70\times10^9(0.025
+A = \frac{232.20\times10^3}{70\times10^9(0.025)}
+$$
+
+#### Selected Cross-Section
+
+$$
+I = \frac{\pi d^4}{64}
+$$
+
+$$
+A = 1989.86\text{mm}^2
+$$
+
+#### Total Weight
+
+$$
+W = 2710(41.633)A
+$$
+
+$$
+W = 222.3\text{kg}
+$$
+
+### 4.9 Selected Design
+
+Design 2 using aluminum was selected as the most efficient configuration.
+
+$$
+A = 1989.86\text{mm}^2
+$$
+
+$$
+d = 50.36\text{mm}
+$$
+
+---
+
+## 5. Final Design: Self-Loading Analysis
+
+### 5.1 Member Self-Weight
+
+The self-weight of each member is distributed to its joints.
+
+$$
+w_{\text{member}} = \rho A g
+$$
+
+$$
+w_{\text{member}} =
+\frac{1969.86}{1000^2}
+(2710)(9.81)
+$$
+
+$$
+w_{\text{member}} = 52.369\text{N/m}
+$$
+
+### 5.2 Additional Joint Loads
+
+$$
+F_A = F_G = 104.74 + 94.41
+$$
+
+$$
+F_A = F_G = 199.15\text{N}
+$$
+
+$$
+F_C = F_D = F_E
+= 2(104.74) + 2(94.41)
+$$
+
+$$
+F_C = F_D = F_E = 398.3\text{N}
+$$
+
+$$
+F_B = F_F
+= 2(94.41) + 104.74
+$$
+
+$$
+F_B = F_F = 293.56\text{N}
+$$
+
+### 5.3 Total Load and Reactions
+
+$$
+\sum W = 2180.32\text{N}
+$$
+
+$$
+R_{AW} = R_{GW} = 1090.46\text{N}
+$$
+
+### 5.4 Updated Member Forces
+
+#### Joint A
+
+$$
+AB =
+-\frac{\sqrt{13}}{3}
+\left(
+5 + \frac{1090.46 - 199.15}{1000}
+\right)
+$$
+
+$$
+AB = -7.080\text{kN}
+\qquad \text{(Compression)} = FG
+$$
+
+$$
+AC = -AB\frac{2}{\sqrt{13}}
+= 3.927\text{kN}
+\qquad \text{(Tension)} = EC
+$$
+
+#### Joint B
+
+$$
+-AB\frac{3}{\sqrt{13}}
+-BC\frac{3}{\sqrt{13}}
+-\frac{293.56}{1000} = 0
+$$
+
+$$
+BC = 6.727\text{kN}
+\qquad \text{(Tension)} = EF
+$$
+
+$$
+BD = AB\frac{2}{\sqrt{13}}
+- BC\frac{2}{\sqrt{13}}
+= -7.659\text{kN}
+\qquad \text{(Compression)} = DF
+$$
+
+#### Joint C
+
+$$
+CD\frac{3}{\sqrt{13}}
++ BC\frac{3}{\sqrt{13}}
+= 5 + \frac{398.3}{1000}
+$$
+
+$$
+CD = -0.239\text{kN}
+\qquad \text{(Compression)} = DE
+$$
+
+$$
+CE = AC + BC\frac{2}{\sqrt{13}}
+- CD\frac{2}{\sqrt{13}}
+= 7.792\text{kN}
+\qquad \text{(Tension)}
+$$
+
+### 5.5 Final Stress Verification
+
+$$
+\sigma_{\max} = \frac{7.792\times10^3}{1989.86}
+$$
+
+$$
+\sigma_{\max} = 3.91\text{MPa}
+$$
+
+$$
+3.91\text{MPa} < 120\text{MPa}
+$$
+
+$$
+\sigma_{\max} < \sigma_{\text{allow}}
+$$
+
+### 5.6 Final Buckling Verification
+
+$$
+P_{\text{cr}} =
+\frac{\pi^2 EI}{\ell^2}
+=
+\frac{\pi^2(70\times10^9)}{4^2}I
+$$
+
+$$
+I = 3.548\times10^{-7}\text{m}^4
+$$
+
+$$
+d = 51.85\text{mm}
+\approx 52\text{mm}
+$$
+
+### 5.7 Final Deflection Verification
+
+$$
+\delta = \frac{143.357\text{kN}\cdot\text{m}}{EA}
+$$
+
+$$
+\delta = 0.000964\text{m}
+= 0.964\text{mm}
+$$
+
+$$
+\delta < 25\text{mm}
+$$
+
+### 5.8 Final Structural Weight
+
+$$
+W_{\text{side}} = 41.633\cdot A\cdot 2710
+$$
+
+$$
+W_{\text{side}} = 239.6\text{kg}
+$$
+
+$$
+W_{\text{total}} = 479.2\text{kg}
+$$
