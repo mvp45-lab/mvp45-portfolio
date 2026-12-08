@@ -81,7 +81,7 @@ $$
 
 Thus we propose two warren trusses: one two-panel and one three-panel.
 
-![Truss Configuration Comparison](/assets/images/Statics/Comparison.png)
+![Truss Configuration Comparison](/assets/images/Comparison.png)
 
 ---
 
@@ -89,7 +89,7 @@ Thus we propose two warren trusses: one two-panel and one three-panel.
 
 ### 2.1 Method of Joints
 
-![Truss FBD — Design 1](/assets/images/Statics/FBD1.png)
+![Truss FBD — Design 1](/assets/images/FBD1.png)
 
 Note: For our calculations here, we consider each side to bear 30kN in accordance with our factor of safety of 2.
 
@@ -119,7 +119,7 @@ $$
 
 ### Joint A
 
-![Joint A FBD — Design 1](/assets/images/Statics/1A.png)
+![Joint A FBD — Design 1](/assets/images/1A.png)
 
 $$
 AB\frac{1}{\sqrt{2}} = -7.5\text{kN}
@@ -141,7 +141,7 @@ $$
 
 ### Joint B
 
-![Joint B FBD — Design 1](/assets/images/Statics/1B.png)
+![Joint B FBD — Design 1](/assets/images/1B.png)
 
 $$
 BC\frac{1}{\sqrt{2}} = -AB\frac{1}{\sqrt{2}}
@@ -166,7 +166,7 @@ We don't even need to analyze joint C!
 
 Apply a unit force of -1kN at C.
 
-![Unit-Load FBD — Design 1](/assets/images/Statics/FBD1U.png)
+![Unit-Load FBD — Design 1](/assets/images/FBD1U.png)
 
 ### Unit-Load Reactions
 
@@ -227,7 +227,7 @@ $$
 
 ### 3.1 Method of Joints
 
-![Truss FBD — Design 2](/assets/images/Statics/FBD2.png)
+![Truss FBD — Design 2](/assets/images/FBD2.png)
 
 ### Support Reactions
 
@@ -261,7 +261,7 @@ $$
 
 ### Joint A
 
-![Joint A FBD — Design 2](/assets/images/Statics/2A.png)
+![Joint A FBD — Design 2](/assets/images/2A.png)
 
 $$
 AB = \frac{\sqrt{13}}{3}(-10)
@@ -277,7 +277,7 @@ $$
 
 ### Joint B
 
-![Joint B FBD — Design 2](/assets/images/Statics/2B.png)
+![Joint B FBD — Design 2](/assets/images/2B.png)
 
 $$
 BC\frac{3}{\sqrt{13}} = -AB\frac{3}{\sqrt{13}}
@@ -296,7 +296,7 @@ $$
 
 ### Joint C
 
-![Joint C FBD — Design 2](/assets/images/Statics/2C.png)
+![Joint C FBD — Design 2](/assets/images/2C.png)
 
 $$
 F_C = -10\text{kN}, \quad BC_y = 10\text{kN}
@@ -313,7 +313,7 @@ $$
 
 Apply a unit load of -1kN at D.
 
-![Unit-Load FBD — Design 2](/assets/images/Statics/FBD2U.png)
+![Unit-Load FBD — Design 2](/assets/images/FBD2U.png)
 
 ### Unit-Load Reactions
 
@@ -705,7 +705,7 @@ $$
 
 #### Joint A
 
-![Joint A FBD — Self-Weight](/assets/images/Statics/3A.png)
+![Joint A FBD — Self-Weight](/assets/images/3A.png)
 
 $$
 AB = -\frac{\sqrt{13}}{3} \left(5 + \frac{1090.46 - 199.15}{1000}\right)
@@ -721,7 +721,7 @@ $$
 
 #### Joint B
 
-![Joint B FBD — Self-Weight](/assets/images/Statics/3B.png)
+![Joint B FBD — Self-Weight](/assets/images/3B.png)
 
 $$
 -AB\frac{3}{\sqrt{13}} -BC\frac{3}{\sqrt{13}} -\frac{293.56}{1000} = 0
@@ -737,7 +737,7 @@ $$
 
 #### Joint C
 
-![Joint C FBD — Self-Weight](/assets/images/Statics/3C.png)
+![Joint C FBD — Self-Weight](/assets/images/3C.png)
 
 $$
 CD\frac{3}{\sqrt{13}} + BC\frac{3}{\sqrt{13}} = 5 + \frac{398.3}{1000}
@@ -814,6 +814,6 @@ $$
 
 ### Final Drawing
 
-![Final Bridge Drawing and Cross-Section](/assets/images/Statics/Final.png)
+![Final Bridge Drawing and Cross-Section](/assets/images/Final.png)
 
 When engineering, we must consider we make some assumptions. We assume ideal pin-pin behavior, no thermal influence, the weight of the deck is accounted for in the 30kN requirement, and that the manufacturing of our 52mm aluminum rods is feasible. If all these factors are negligible or accounted for in our factor of safety and design requirements, then we may proceed with construction of our pedestrian bridge.
